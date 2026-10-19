@@ -56,6 +56,8 @@ p3m resolution
 4) Magnetite in a cubic lattice: magnetite8.xyz for initialization of 
 the a,b,c cell
 
+> magnetite8.xyz
+
 
 ## References
 
