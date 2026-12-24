@@ -15,12 +15,9 @@ of magnetic magnetite sintering.
 
 ## Simulation Procedures and our Theory
 
-Electron spins of Fe(3+), Fe(2+) and O(2-) in cubic cells
-
-Magnetic microwaves of giga-Hertz frequency that is 2.5 GHz
-
-Metropolis criterion is used to accept/reject in the MC cycle
-
+Electron spins of Fe(3+), Fe(2+) and O(2-) in cubic cells, 
+magnetic microwaves of giga-Hertz frequency that is 2.5 GHz, 
+and metropolis criterion is used to accept/reject in the MC cycle.
 Dissipation spin molecular dynamics simulation is executed in the MD cycle.
 
   > Execution of a few 1,000,000 steps (1 GHz range) for $ Delta t= 0.001 $ ps
