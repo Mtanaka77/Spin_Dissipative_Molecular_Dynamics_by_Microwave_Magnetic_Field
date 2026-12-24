@@ -10,8 +10,8 @@ Microwave sintering was tested by experiments and good quarity irons were create
 Later, theory and numerical simulation were used to identify unpaired 3d 
 electron spins of Fe(3+) and Fe(2+) irons to increase much above the Curie 
 temperature (M. Tanaka et al., Phys. Rev. B, 2009), Ref.2. The recent 
-simulations using Fortran 2003/2008 and MPICH4 with the updated code 
-reproduce the same result of magnetic magnetite sintering.
+simulations using Fortran 2003/2008 and MPICH4 reproduce the same result 
+of magnetic magnetite sintering.
 
 ## Simulation Procedures and our Theory
 
