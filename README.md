@@ -1,4 +1,4 @@
-# Spin Dissipative Molecular Dynamics by Magnetic Microwaves #
+# Spin Dissipative Molecular Dynamics by Magnetic Microwave Applications #
 
 ## Microwave Sintering Experiments and its Theory
 
